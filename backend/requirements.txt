@@ -1,0 +1,33 @@
+# --- Noyau API & Base de données ---
+fastapi
+uvicorn[standard]
+supabase
+python-multipart
+python-dotenv
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+aiofiles
+email-validator
+langchain-google-genai
+google-generativeai
+
+# --- IA, Agents & RAG ---
+crewai
+crewai-tools
+langchain
+langchain-openai
+faiss-cpu
+sentence-transformers
+
+# --- Utilitaires de fichiers ---
+pypdf
+python-docx
+
+# --- Sandbox & Data ---
+docker
+psutil
+pandas
+numpy
